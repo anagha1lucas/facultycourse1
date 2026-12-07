@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anagha John | Faculty Academic Portal</title>
+<meta name="description" content="Individual faculty academic resource portal: subject-wise learning materials.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/config.js"></script>
+<script src="js/app.js" defer></script>
+</head>
+<body data-page="home" data-title="Home">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+
+<main id="main">
+  <section class="hero" id="hero" aria-label="Introduction"><div class="container"><div class="spinner"></div></div></section>
+  <section class="block hidden" id="expertise-block"><div class="container">
+    <div class="section-head"><div><h2>Areas of Expertise</h2></div></div><div id="expertise-list"></div></div></section>
+  <section class="block alt"><div class="container">
+    <div class="section-head"><div><h2>Currently Handled Subjects</h2><p>Learning resources for the current academic year.</p></div>
+      <a class="btn btn-outline" href="subjects.html">All subjects</a></div>
+    <div class="grid" id="current-subjects"><div class="state"><div class="spinner"></div><p>Loading subjects…</p></div></div></div></section>
+  <section class="block" id="latest-block"><div class="container">
+    <div class="section-head"><div><h2>Latest Academic Resources</h2><p>Recently listed materials from current subjects.</p></div></div>
+    <div class="grid" id="latest"></div></div></section>
+  <section class="block alt"><div class="container">
+    <div class="section-head"><div><h2>Quick Access</h2></div></div>
+    <div class="grid">
+      <article class="card"><h3>Subjects</h3><p>Browse by year, branch and semester.</p><div class="spacer"></div><a class="btn btn-primary btn-sm" href="subjects.html">Open subjects</a></article>
+      <article class="card"><h3>Academic Archive</h3><p>Materials from earlier academic years.</p><div class="spacer"></div><a class="btn btn-primary btn-sm" href="archive.html">Open archive</a></article>
+      <article class="card"><h3>Faculty Profile</h3><p>Qualification and professional details.</p><div class="spacer"></div><a class="btn btn-primary btn-sm" href="profile.html">View profile</a></article>
+    </div></div></section>
+</main>
+<footer id="site-footer"></footer>
+<noscript><p style="padding:1rem">This portal needs JavaScript to display content.</p></noscript>
+</body>
+</html>
